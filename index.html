@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ship Capacity Binary Search Visualization</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Minimum Ship Capacity Visualization</h1>
+
+        <section class="input-section">
+            <label for="packagesInput">Package weights (comma separated):</label>
+            <input type="text" id="packagesInput" value="1,2,3,4,5,6,7,8,9,10" />
+
+            <label for="daysInput">Days (D):</label>
+            <input type="number" id="daysInput" value="5" min="1" />
+
+            <button id="startBtn">Start Visualization</button>
+        </section>
+
+        <section class="binary-search-info">
+            <h2>Binary Search Status</h2>
+            <div class="range-display">
+                <span>Low: <span id="lowValue"></span></span>
+                <span>Mid: <span id="midValue"></span></span>
+                <span>High: <span id="highValue"></span></span>
+            </div>
+            <div id="stepsLog"></div>
+        </section>
+
+        <section class="visualization-section">
+            <h2>Package Loading per Day</h2>
+            <div id="packagesContainer"></div>
+        </section>
+
+        <section class="control-section">
+            <button id="prevStepBtn" disabled>◀ Previous Step</button>
+            <button id="nextStepBtn" disabled>Next Step ▶</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
